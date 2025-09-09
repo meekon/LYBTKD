@@ -1,0 +1,5 @@
+{
+  "name": "Lyall Bay TKD Attendance Tracker",
+  "description": "A simple and efficient application for Taekwon-do instructors to track student attendance. Add students, mark attendance for each class, and maintain a running total to ensure students meet their training requirements.",
+  "requestFramePermissions": []
+}
